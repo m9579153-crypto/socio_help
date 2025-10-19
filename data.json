@@ -1,0 +1,889 @@
+{
+  "whatsapp": {
+    "lastseen_online": {
+      "steps": [
+        {
+          "image": "static/screenshots/whatsapp/menu_settings.png",
+          "text": "Open WhatsApp and tap the three dots (⋮) in the top-right corner.",
+          "title": "Menu Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/settings_main.png",
+          "text": "Select 'Settings' from the menu to open Main Settings page.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/lastseen_online.png",
+          "text": "Go to 'Privacy' → 'Last Seen and Online'.",
+          "title": "Last Seen"
+        },
+        {
+          "image": "static/screenshots/whatsapp/lastseen_online2.png",
+          "text": "Select 'Nobody' or 'My Contacts' to hide your last seen status.",
+          "title": "Last Seen Option"
+        }
+      ]
+    },
+    "profile_photo_privacy": {
+      "steps": [
+        {
+          "image": "static/screenshots/whatsapp/menu_settings.png",
+          "text": "Open the menu (⋮) and tap 'Settings'.",
+          "title": "Menu Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/settings_main.png",
+          "text": "Go to Main Settings page → Privacy.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/privacy_profilepic.png",
+          "text": "Tap 'Profile Photo'.",
+          "title": "Profile Photo Privacy"
+        },
+        {
+          "image": "static/screenshots/whatsapp/privacy_profilepic2.png",
+          "text": "Choose who can see your profile photo: Everyone, My Contacts, or Nobody.",
+          "title": "Profile Photo Option"
+        }
+      ]
+    },
+    "status_privacy": {
+      "steps": [
+        {
+          "image": "static/screenshots/whatsapp/menu_settings.png",
+          "text": "Tap the three dots (⋮) → 'Settings'.",
+          "title": "Menu Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/settings_main.png",
+          "text": "Go to Main Settings page → Privacy.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/privacy_status.png",
+          "text": "Tap 'Status'.",
+          "title": "Status Privacy"
+        },
+        {
+          "image": "static/screenshots/whatsapp/privacy_status2.png",
+          "text": "Choose who can see your status updates.",
+          "title": "Status Option"
+        }
+      ]
+    },
+    "calls_silence": {
+      "steps": [
+        {
+          "image": "static/screenshots/whatsapp/menu_settings.png",
+          "text": "Tap the menu (⋮) → 'Settings'.",
+          "title": "Menu Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/settings_main.png",
+          "text": "Go to Main Settings page → Privacy.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/calls_silence.png",
+          "text": "Scroll to 'Calls' → 'Silence Unknown Callers'.",
+          "title": "Calls Silence"
+        },
+        {
+          "image": "static/screenshots/whatsapp/calls_silence2.png",
+          "text": "Turn the toggle ON to silence unknown calls.",
+          "title": "Calls Silence Option"
+        }
+      ]
+    },
+    "default_msg_timer": {
+      "steps": [
+        {
+          "image": "static/screenshots/whatsapp/menu_settings.png",
+          "text": "Tap the menu (⋮) → 'Settings'.",
+          "title": "Menu Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/settings_main.png",
+          "text": "Go to Main Settings page → Privacy.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/default_msg_timer.png",
+          "text": "Tap 'Default Message Timer'.",
+          "title": "Default Message Timer"
+        },
+        {
+          "image": "static/screenshots/whatsapp/default_msg_timer2.png",
+          "text": "Choose the message duration (24 hours, 7 days, etc.).",
+          "title": "Default Timer Option"
+        }
+      ]
+    },
+    "groups_privacy": {
+      "steps": [
+        {
+          "image": "static/screenshots/whatsapp/menu_settings.png",
+          "text": "Tap the menu (⋮) → 'Settings'.",
+          "title": "Menu Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/settings_main.png",
+          "text": "Go to Main Settings page → Privacy.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/groups_list.png",
+          "text": "Tap 'Groups' to manage who can add you.",
+          "title": "Groups Privacy"
+        },
+        {
+          "image": "static/screenshots/whatsapp/groups_privacy.png",
+          "text": "Select from Everyone, My Contacts, or My Contacts Except...",
+          "title": "Groups Option"
+        }
+      ]
+    },
+    "live_location": {
+      "steps": [
+        {
+          "image": "static/screenshots/whatsapp/menu_settings.png",
+          "text": "Tap the menu (⋮) → 'Settings'.",
+          "title": "Menu Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/settings_main.png",
+          "text": "Go to Main Settings page → Privacy.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/live_location.png",
+          "text": "Tap 'Live Location'.",
+          "title": "Live Location"
+        },
+        {
+          "image": "static/screenshots/whatsapp/live_location2.png",
+          "text": "Stop sharing or manage who can see your location.",
+          "title": "Live Location Option"
+        }
+      ]
+    },
+    "account_privacy": {
+      "steps": [
+        {
+          "image": "static/screenshots/whatsapp/menu_settings.png",
+          "text": "Tap the menu (⋮) → 'Settings'.",
+          "title": "Menu Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/settings_main.png",
+          "text": "Go to Main Settings page → Privacy.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/whatsapp/account_privacy.png",
+          "text": "Manage your account privacy options here.",
+          "title": "Account Privacy"
+        }
+      ]
+    }
+  },
+  "x": {
+    "audience_tagging": {
+      "steps": [
+        {
+          "image": "static/screenshots/x/Settings.png",
+          "text": "Open X app → Tap profile → Settings.",
+          "title": "Settings Menu"
+        },
+        {
+          "image": "static/screenshots/x/home_screen.png",
+          "text": "Go to Main Settings page.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/x/audience_and_tagging.png",
+          "text": "Tap 'Audience and Tagging'.",
+          "title": "Audience and Tagging"
+        },
+        {
+          "image": "static/screenshots/x/audience_and_tagging2.png",
+          "text": "Adjust who can tag you and view your content.",
+          "title": "Audience and Tagging Option"
+        }
+      ]
+    },
+    "location": {
+      "steps": [
+        {
+          "image": "static/screenshots/x/Settings.png",
+          "text": "Open Settings menu in X app.",
+          "title": "Settings Menu"
+        },
+        {
+          "image": "static/screenshots/x/home_screen.png",
+          "text": "Go to Main Settings page.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/x/location.png",
+          "text": "Tap 'Location'.",
+          "title": "Location"
+        },
+        {
+          "image": "static/screenshots/x/location2.png",
+          "text": "Manage location sharing settings.",
+          "title": "Location Option"
+        }
+      ]
+    },
+    "message_settings": {
+      "steps": [
+        {
+          "image": "static/screenshots/x/Settings.png",
+          "text": "Open Settings menu.",
+          "title": "Settings Menu"
+        },
+        {
+          "image": "static/screenshots/x/home_screen.png",
+          "text": "Go to Main Settings.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/x/message_settings.png",
+          "text": "Tap 'Message Settings'.",
+          "title": "Message Settings"
+        }
+      ]
+    },
+    "privacy_and_safety": {
+      "steps": [
+        {
+          "image": "static/screenshots/x/Settings.png",
+          "text": "Open Settings menu.",
+          "title": "Settings Menu"
+        },
+        {
+          "image": "static/screenshots/x/home_screen.png",
+          "text": "Go to Main Settings.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/x/privacy_and_safety.png",
+          "text": "Tap 'Privacy and Safety' to manage privacy settings.",
+          "title": "Privacy and Safety"
+        }
+      ]
+    },
+    "security_twofactor": {
+      "steps": [
+        {
+          "image": "static/screenshots/x/Settings.png",
+          "text": "Open Settings menu.",
+          "title": "Settings Menu"
+        },
+        {
+          "image": "static/screenshots/x/home_screen.png",
+          "text": "Go to Main Settings.",
+          "title": "Main Settings"
+        },
+        {
+          "image": "static/screenshots/x/security.png",
+          "text": "Tap 'Security'.",
+          "title": "Security"
+        },
+        {
+          "image": "static/screenshots/x/twofactor.png",
+          "text": "Enable two-factor authentication.",
+          "title": "Two-Factor Authentication"
+        },
+        {
+          "image": "static/screenshots/x/twofactor2.png",
+          "text": "Complete the setup with code or authentication app.",
+          "title": "Two-Factor Option"
+        }
+      ]
+    }
+  },
+  "facebook": {
+    "main_menu": {
+      "steps": [
+        {
+          "image": "static/screenshots/facebook/Main_menu.png",
+          "text": "Open the Facebook app and tap the menu icon (☰).",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/Main_menu2.png",
+          "text": "This is the main menu page where you can access all options.",
+          "title": "Main Menu"
+        }
+      ]
+    },
+    "privacy_checkup": {
+      "steps": [
+        {
+          "image": "static/screenshots/facebook/Main_menu.png",
+          "text": "Open the Facebook app and tap the menu icon (☰).",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/Main_menu2.png",
+          "text": "This is the main menu page where you can access all options.",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/privacy_checkup.png",
+          "text": "Open Main Menu → Privacy Checkup.",
+          "title": "Privacy Checkup"
+        },
+        {
+          "image": "static/screenshots/facebook/privacy_checkup2.png",
+          "text": "Follow the guided steps to review your privacy settings.",
+          "title": "Privacy Checkup Step 2"
+        }
+      ]
+    },
+    "how_people_find": {
+      "steps": [
+        {
+          "image": "static/screenshots/facebook/Main_menu.png",
+          "text": "Open the Facebook app and tap the menu icon (☰).",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/Main_menu2.png",
+          "text": "This is the main menu page where you can access all options.",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/How_people_find.png",
+          "text": "Go to Privacy Settings → How People Find You.",
+          "title": "How People Find You"
+        },
+        {
+          "image": "static/screenshots/facebook/How_people_find2.png",
+          "text": "Adjust who can send you friend requests and search for you.",
+          "title": "How People Find You Step 2"
+        }
+      ]
+    },
+    "blocking": {
+      "steps": [
+        {
+          "image": "static/screenshots/facebook/Main_menu.png",
+          "text": "Open Main Menu (☰).",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/Main_menu2.png",
+          "text": "This is the main menu page where you can access all options.",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/blocking.png",
+          "text": "Go to Settings → Blocking.",
+          "title": "Blocking"
+        },
+        {
+          "image": "static/screenshots/facebook/blocking2.png",
+          "text": "Add or remove users from your block list.",
+          "title": "Blocking Step 2"
+        }
+      ]
+    },
+    "device_permissions": {
+      "steps": [
+        {
+          "image": "static/screenshots/facebook/Main_menu.png",
+          "text": "Open Main Menu (☰).",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/Main_menu2.png",
+          "text": "This is the main menu page where you can access all options.",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/Device_permissions.png",
+          "text": "Go to Settings → Device Permissions.",
+          "title": "Device Permissions"
+        },
+        {
+          "image": "static/screenshots/facebook/Device_permissions2.png",
+          "text": "Manage which devices have access to your account.",
+          "title": "Device Permissions Step 2"
+        }
+      ]
+    },
+    "password": {
+      "steps": [
+        {
+          "image": "static/screenshots/facebook/Main_menu.png",
+          "text": "Open Main Menu (☰).",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/Main_menu2.png",
+          "text": "This is the main menu page where you can access all options.",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/password.png",
+          "text": "Go to Settings → Security and Login → Change Password.",
+          "title": "Password"
+        },
+        {
+          "image": "static/screenshots/facebook/password2.png",
+          "text": "Enter your current password and new password to update.",
+          "title": "Password Step 2"
+        }
+      ]
+    },
+    "post": {
+      "steps": [
+        {
+          "image": "static/screenshots/facebook/Main_menu.png",
+          "text": "Open Main Menu (☰).",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/Main_menu2.png",
+          "text": "This is the main menu page where you can access all options.",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/post.png",
+          "text": "Go to Settings → Posts.",
+          "title": "Post Settings"
+        },
+        {
+          "image": "static/screenshots/facebook/post2.png",
+          "text": "Adjust who can see your posts and timeline.",
+          "title": "Post Step 2"
+        }
+      ]
+    },
+    "notifications": {
+      "steps": [
+        {
+          "image": "static/screenshots/facebook/Main_menu.png",
+          "text": "Open Main Menu (☰).",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/Main_menu2.png",
+          "text": "This is the main menu page where you can access all options.",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/Notifications.png",
+          "text": "Go to Settings → Notifications.",
+          "title": "Notifications"
+        },
+        {
+          "image": "static/screenshots/facebook/Notifications2.png",
+          "text": "Manage notification preferences for posts, tags, and more.",
+          "title": "Notifications Step 2"
+        }
+      ]
+    },
+    "ad_preferences": {
+      "steps": [
+        {
+          "image": "static/screenshots/facebook/Main_menu.png",
+          "text": "Open Main Menu (☰).",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/Main_menu2.png",
+          "text": "This is the main menu page where you can access all options.",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/ad_preferences.png",
+          "text": "Go to Settings → Ad Preferences.",
+          "title": "Ad Preferences"
+        },
+        {
+          "image": "static/screenshots/facebook/ad_preferences2.png",
+          "text": "Manage which ads you see and ad targeting preferences.",
+          "title": "Ad Preferences Step 2"
+        }
+      ]
+    },
+    "profile_locking": {
+      "steps": [
+        {
+          "image": "static/screenshots/facebook/Main_menu.png",
+          "text": "Open Main Menu (☰).",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/Main_menu2.png",
+          "text": "This is the main menu page where you can access all options.",
+          "title": "Main Menu"
+        },
+        {
+          "image": "static/screenshots/facebook/profile_locking.png",
+          "text": "Go to Settings → Profile Locking.",
+          "title": "Profile Locking"
+        },
+        {
+          "image": "static/screenshots/facebook/profile_locking2.png",
+          "text": "Enable profile lock to restrict who can view your posts and photos.",
+          "title": "Profile Locking Step 2"
+        }
+      ]
+    }
+  }
+  ,
+"instagram": {
+  "change_password": {
+    "steps": [
+      {
+        "image": "static/screenshots/instagram/main.png",
+        "text": "Open Instagram and tap your profile → Menu (☰).",
+        "title": "Main Menu"
+      },
+      {
+        "image": "static/screenshots/instagram/account.png",
+        "text": "Go to Account settings.",
+        "title": "Account Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/settings.png",
+        "text": "Open Settings and Privacy.",
+        "title": "Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/password.png",
+        "text": "Tap 'Password' under 'How you log in'.",
+        "title": "Password Option"
+      },
+      {
+        "image": "static/screenshots/instagram/password2.png",
+        "text": "Enter your current and new password.",
+        "title": "Change Password"
+      },
+      {
+        "image": "static/screenshots/instagram/password3.png",
+        "text": "Tap 'Save' to update your password.",
+        "title": "Save Password"
+      }
+    ]
+  },
+  "two_factor_authentication": {
+    "steps": [
+      {
+        "image": "static/screenshots/instagram/main.png",
+        "text": "Go to your profile → Menu (☰).",
+        "title": "Main Menu"
+      },
+      {
+        "image": "static/screenshots/instagram/account.png",
+        "text": "Open Account settings.",
+        "title": "Account Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/settings.png",
+        "text": "Go to 'Settings and Privacy'.",
+        "title": "Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/two_factor.png",
+        "text": "Tap 'Two-Factor Authentication'.",
+        "title": "Two-Factor Setup"
+      },
+      {
+        "image": "static/screenshots/instagram/two_factor2.png",
+        "text": "Choose a security method: App, SMS, or WhatsApp.",
+        "title": "Select Method"
+      },
+      {
+        "image": "static/screenshots/instagram/two_factor3.png",
+        "text": "Turn ON your preferred two-factor method.",
+        "title": "Enable 2FA"
+      },
+      {
+        "image": "static/screenshots/instagram/two_factor4.png",
+        "text": "Complete verification using code or app.",
+        "title": "Verification Step"
+      },
+      {
+        "image": "static/screenshots/instagram/two_factor5.png",
+        "text": "You’ve successfully enabled two-factor authentication.",
+        "title": "2FA Success"
+      }
+    ]
+  },
+  "account_privacy": {
+    "steps": [
+      {
+        "image": "static/screenshots/instagram/main.png",
+        "text": "Open Instagram → Menu (☰).",
+        "title": "Main Menu"
+      },
+      {
+        "image": "static/screenshots/instagram/account.png",
+        "text": "Go to Account settings.",
+        "title": "Account Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/account_privacy.png",
+        "text": "Tap 'Account Privacy'.",
+        "title": "Account Privacy"
+      },
+      {
+        "image": "static/screenshots/instagram/account_privacy2.png",
+        "text": "Enable 'Private Account' to limit who can see your posts.",
+        "title": "Privacy Option"
+      },
+      {
+        "image": "static/screenshots/instagram/account_privacy3.png",
+        "text": "Confirm your selection to apply privacy settings.",
+        "title": "Privacy Confirmation"
+      }
+    ]
+  },
+  "deactivate_account": {
+    "steps": [
+      {
+        "image": "static/screenshots/instagram/main.png",
+        "text": "Go to your profile → Menu (☰).",
+        "title": "Main Menu"
+      },
+      {
+        "image": "static/screenshots/instagram/account.png",
+        "text": "Open Account settings.",
+        "title": "Account Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/settings.png",
+        "text": "Tap 'Settings and Privacy'.",
+        "title": "Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/account_deactivate.png",
+        "text": "Tap 'Personal details' → 'Account ownership and control'.",
+        "title": "Deactivate Account"
+      },
+      {
+        "image": "static/screenshots/instagram/account_deactivate2.png",
+        "text": "Select 'Deactivation or deletion'.",
+        "title": "Deactivation Step 1"
+      },
+      {
+        "image": "static/screenshots/instagram/account_deactivate3.png",
+        "text": "Choose the account you want to deactivate.",
+        "title": "Select Account"
+      },
+      {
+        "image": "static/screenshots/instagram/account_deactivate4.png",
+        "text": "Select 'Deactivate account' and continue.",
+        "title": "Deactivate Option"
+      },
+      {
+        "image": "static/screenshots/instagram/account_deactivate5.png",
+        "text": "Enter your password for confirmation.",
+        "title": "Password Confirmation"
+      },
+      {
+        "image": "static/screenshots/instagram/account_deactivate6.png",
+        "text": "Tap 'Continue' to complete the process.",
+        "title": "Confirm Deactivation"
+      },
+      {
+        "image": "static/screenshots/instagram/account_deactivate7.png",
+        "text": "Your account is now deactivated temporarily.",
+        "title": "Deactivation Done"
+      },
+      {
+        "image": "static/screenshots/instagram/account_deactivate8.png",
+        "text": "You can reactivate anytime by logging back in.",
+        "title": "Reactivation Note"
+      },
+      {
+        "image": "static/screenshots/instagram/account_deactivate9.png",
+        "text": "Deactivation successful message appears.",
+        "title": "Completion"
+      }
+    ]
+  },
+  "close_friends": {
+    "steps": [
+      {
+        "image": "static/screenshots/instagram/main.png",
+        "text": "Go to your profile → Menu (☰).",
+        "title": "Main Menu"
+      },
+      {
+        "image": "static/screenshots/instagram/account.png",
+        "text": "Open Account settings.",
+        "title": "Account Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/close_friends.png",
+        "text": "Tap 'Close Friends' under 'How you share'.",
+        "title": "Close Friends"
+      },
+      {
+        "image": "static/screenshots/instagram/close_friends2.png",
+        "text": "Add or remove people from your close friends list.",
+        "title": "Manage Close Friends"
+      }
+    ]
+  },
+  "blocking": {
+    "steps": [
+      {
+        "image": "static/screenshots/instagram/main.png",
+        "text": "Open Instagram → Menu (☰).",
+        "title": "Main Menu"
+      },
+      {
+        "image": "static/screenshots/instagram/account.png",
+        "text": "Go to Account settings.",
+        "title": "Account Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/blocking.png",
+        "text": "Tap 'Blocking'.",
+        "title": "Blocking"
+      },
+      {
+        "image": "static/screenshots/instagram/blocking2.png",
+        "text": "Search for the person you want to block.",
+        "title": "Blocking Step 1"
+      },
+      {
+        "image": "static/screenshots/instagram/blocking3.png",
+        "text": "Select the account and tap 'Block'.",
+        "title": "Blocking Step 2"
+      },
+      {
+        "image": "static/screenshots/instagram/blocking4.png",
+        "text": "Confirm the action to block the user.",
+        "title": "Blocking Step 3"
+      },
+      {
+        "image": "static/screenshots/instagram/blocking5.png",
+        "text": "You can review blocked users anytime.",
+        "title": "Blocking Step 4"
+      },
+      {
+        "image": "static/screenshots/instagram/blocking6.png",
+        "text": "Unblock if needed by visiting their profile.",
+        "title": "Unblock Option"
+      }
+    ]
+  },
+  "hide_story": {
+    "steps": [
+      {
+        "image": "static/screenshots/instagram/main.png",
+        "text": "Go to your profile → Menu (☰).",
+        "title": "Main Menu"
+      },
+      {
+        "image": "static/screenshots/instagram/account.png",
+        "text": "Open Account settings.",
+        "title": "Account Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/hide_story.png",
+        "text": "Go to 'Privacy' → 'Story'.",
+        "title": "Hide Story"
+      },
+      {
+        "image": "static/screenshots/instagram/hide_story2.png",
+        "text": "Choose who you want to hide your story from.",
+        "title": "Hide Story Option"
+      }
+    ]
+  },
+  "notifications": {
+    "steps": [
+      {
+        "image": "static/screenshots/instagram/main.png",
+        "text": "Open Instagram → Menu (☰).",
+        "title": "Main Menu"
+      },
+      {
+        "image": "static/screenshots/instagram/account.png",
+        "text": "Go to Account settings.",
+        "title": "Account Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/notification.png",
+        "text": "Tap 'Notifications' to view notification settings.",
+        "title": "Notifications"
+      },
+      {
+        "image": "static/screenshots/instagram/notification2.png",
+        "text": "Manage push notifications for likes, comments, and messages.",
+        "title": "Notifications Step 1"
+      },
+      {
+        "image": "static/screenshots/instagram/notification3.png",
+        "text": "You can mute certain notifications if needed.",
+        "title": "Notifications Step 2"
+      },
+      {
+        "image": "static/screenshots/instagram/notification4.png",
+        "text": "Save your preferences once done.",
+        "title": "Save Notification Settings"
+      }
+    ]
+  },
+  "comments_control": {
+    "steps": [
+      {
+        "image": "static/screenshots/instagram/main.png",
+        "text": "Go to your profile → Menu (☰).",
+        "title": "Main Menu"
+      },
+      {
+        "image": "static/screenshots/instagram/account.png",
+        "text": "Open Account settings.",
+        "title": "Account Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/comment.png",
+        "text": "Go to 'Privacy' → 'Comments'.",
+        "title": "Comments Control"
+      },
+      {
+        "image": "static/screenshots/instagram/comment2.png",
+        "text": "Choose who can comment on your posts.",
+        "title": "Comments Option"
+      }
+    ]
+  },
+  "message_settings": {
+    "steps": [
+      {
+        "image": "static/screenshots/instagram/main.png",
+        "text": "Open Instagram → Menu (☰).",
+        "title": "Main Menu"
+      },
+      {
+        "image": "static/screenshots/instagram/account.png",
+        "text": "Go to Account settings.",
+        "title": "Account Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/message.png",
+        "text": "Tap 'Messages and Story Replies'.",
+        "title": "Message Settings"
+      },
+      {
+        "image": "static/screenshots/instagram/message2.png",
+        "text": "Adjust who can message you and where they appear.",
+        "title": "Message Option"
+      }
+    ]
+  }
+}
+
+}
